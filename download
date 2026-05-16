@@ -1,0 +1,64 @@
+import React from 'react';
+import AppLogo from '@/components/ui/AppLogo';
+import Icon from '@/components/ui/AppIcon';
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-border bg-background pt-12 pb-8 relative z-10">
+      <div className="container mx-auto px-4 max-w-7xl">
+        {/* Disclaimer Banner */}
+        <div className="bg-secondary/40 border border-primary/20 px-6 py-4 mb-10 text-center">
+          <p className="text-sm text-muted font-sans leading-relaxed">
+            <span className="text-primary font-semibold">⚠ Important Disclaimer: </span>
+            We are not attorneys and do not provide legal advice. We offer consulting services
+            and assistance with document preparation only.
+          </p>
+        </div>
+
+        {/* Linear single-row footer */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+          <a href="/" className="flex items-center gap-3">
+            <AppLogo size={32} />
+            <span className="font-display text-sm font-semibold text-foreground tracking-tight">
+              US Immigration Help Center
+            </span>
+          </a>
+
+          <nav className="flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-muted-foreground">
+            <a href="#services" className="hover:text-foreground transition-colors">Services</a>
+            <a href="#pricing" className="hover:text-foreground transition-colors">Pricing</a>
+            <a href="#faq" className="hover:text-foreground transition-colors">FAQ</a>
+            <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
+          </nav>
+
+          <div className="flex items-center gap-4">
+            <a
+              href="https://wa.me/38978982054"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="w-9 h-9 flex items-center justify-center border border-border text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+            >
+              <Icon name="ChatBubbleLeftRightIcon" size={16} variant="outline" />
+            </a>
+            <a
+              href="mailto:usimmigration.helpcenter@gmail.com"
+              aria-label="Email"
+              className="w-9 h-9 flex items-center justify-center border border-border text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+            >
+              <Icon name="EnvelopeIcon" size={16} variant="outline" />
+            </a>
+          </div>
+        </div>
+
+        <div className="mt-8 pt-6 border-t border-border/50 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-muted-foreground">
+          <span>© 2026 US Immigration Help Center. All Rights Reserved.</span>
+          <div className="flex gap-4">
+            <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-foreground transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
